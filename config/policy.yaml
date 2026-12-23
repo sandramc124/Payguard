@@ -1,0 +1,5 @@
+# All money is in paise (1 rupee = 100 paise). These are sample values.
+currency: INR
+new_payee_step_up_paise: 2500000    # Rs 25,000
+rolling_window_hours: 24
+rolling_cap_per_payee_paise: 20000000   # Rs 2,00,000
